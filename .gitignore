@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.env
+.venv
+cat > .gitignore << 'EOF'
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.env
+.venv/
+
+.vscode/
